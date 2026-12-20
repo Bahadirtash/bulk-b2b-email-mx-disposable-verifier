@@ -4,6 +4,11 @@ version = "1.0.0"
 edition = "2021"
 license = "MIT"
 description = "128MB 100% Rust Bulk B2B Email Verifier, Disposable Blocker & MX/SPF/DMARC Reputation Engine + Standby MCP"
+repository = "https://github.com/Bahadirtash/bulk-b2b-email-mx-disposable-verifier"
+homepage = "https://omni.bahatechsoftware.com"
+readme = "README.md"
+categories = ["command-line-utilities", "email"]
+keywords = ["email", "mx", "spf", "dmarc", "mcp"]
 
 [workspace]
 
