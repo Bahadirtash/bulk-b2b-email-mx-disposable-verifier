@@ -1,0 +1,18 @@
+version: 1
+name: bulk-b2b-email-mx-disposable-verifier
+description: "128MB Rust bulk B2B email, disposable and MX verifier."
+runtime: container
+build:
+  dockerfile: Dockerfile
+startCommand:
+  type: http
+  command: /usr/local/bin/actor-bin
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0xaDeB173949D1a810C77f4DF1647BdF011eb010de"
+  asset: usdc
+  tools:
+    - name: verify_b2b_emails
+      price: "0.01"
+      description: "Verify emails for syntax, disposable domains, role accounts and MX provider"

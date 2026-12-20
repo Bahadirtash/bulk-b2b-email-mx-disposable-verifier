@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bahatechsoftware.omni/bulk-b2b-email-mx-disposable-verifier",
+  "title": "128MB Rust Bulk B2B Email & MX Verifier",
+  "description": "100% Rust bulk B2B email syntax, disposable blocker & MX provider fingerprint MCP server.",
+  "repository": {
+    "url": "https://github.com/Bahadirtash/bulk-b2b-email-mx-disposable-verifier",
+    "source": "github"
+  },
+  "websiteUrl": "https://apify.com/bahatech/bulk-b2b-email-mx-disposable-verifier",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bahatech--bulk-b2b-email-mx-disposable-verifier.apify.actor/mcp"
+    }
+  ]
+}
