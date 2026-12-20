@@ -26,3 +26,17 @@ Enterprise Security & Compliance Suite: **[omni.bahatechsoftware.com](https://om
 ## Inspect & Test Online (Glama MCP Directory)
 
 Inspect exported MCP tool schemas on [Glama MCP Servers](https://glama.ai/mcp/servers/Bahadirtash/bulk-b2b-email-mx-disposable-verifier) or test JSON-RPC calls with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<!-- BAHATECH-ECOSYSTEM-START -->
+
+## Official Packages, Extensions & Pro License
+
+- **crates.io (100% Pure Rust CLI):** `cargo install bulk-b2b-email-mx-disposable-verifier` — [https://crates.io/crates/bulk-b2b-email-mx-disposable-verifier](https://crates.io/crates/bulk-b2b-email-mx-disposable-verifier)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/bulk-b2b-email-mx-disposable-verifier](https://glama.ai/mcp/servers/@Bahadirtash/bulk-b2b-email-mx-disposable-verifier)
+- **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/shieldmsp-live-spfdmarc-radar/](https://addons.mozilla.org/en-US/firefox/addon/shieldmsp-live-spfdmarc-radar/)
+- **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/namespace/bahatech](https://open-vsx.org/namespace/bahatech)
+- **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
+- **Interactive Compliance Guide:** [https://omni.bahatechsoftware.com/guides/bulk-b2b-email-mx-dmarc-deliverability-guide.html](https://omni.bahatechsoftware.com/guides/bulk-b2b-email-mx-dmarc-deliverability-guide.html)
+- **Instant Pro / Master Pass License (Polar.sh — Card / Apple Pay / Google Pay):** [Buy via Polar.sh](https://buy.polar.sh/polar_cl_c31oqV7mkGvLVGdrNDGdKRzjI3rPf2FE3MHw14KlAVG) • [All 15 Suites Storefront](https://omni.bahatechsoftware.com)
+
+<!-- BAHATECH-ECOSYSTEM-END -->
