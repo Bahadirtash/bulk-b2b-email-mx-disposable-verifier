@@ -1,3 +1,4 @@
+mod guard;
 use serde_json::{json, Value};
 use sha2::{Digest, Sha256};
 use std::collections::HashMap;
@@ -124,13 +125,7 @@ pub fn verify_emails_live(emails: &[String]) -> Vec<Value> {
         let mx = if !dom.is_empty() && dom.contains('.') {
             mx_cache
                 .entry(dom.clone())
-                .or_insert_with(|| {
-                    Command::new("dig")
-                        .args(["+short", "MX", &dom])
-                        .output()
-                        .map(|o| String::from_utf8_lossy(&o.stdout).into_owned())
-                        .unwrap_or_default()
-                })
+                .or_insert_with(|| guard::safe_dig("MX", &dom))
                 .clone()
         } else {
             String::new()
@@ -240,10 +235,14 @@ fn handle_http(mut stream: TcpStream) {
     let method = parts.next().unwrap_or("");
     let path = parts.next().unwrap_or("/");
     let mut content_len = 0usize;
+    let mut gw_secret = String::new();
     loop {
         let mut line = String::new();
         if reader.read_line(&mut line).unwrap_or(0) == 0 || line == "\r\n" || line == "\n" {
             break;
+        }
+        if line.to_ascii_lowercase().starts_with("x-mcpize-proxy-secret:") {
+            gw_secret = line.splitn(2, ':').nth(1).unwrap_or("").trim().to_string();
         }
         if line.to_ascii_lowercase().starts_with("content-length:") {
             content_len = line.split(':').nth(1).unwrap_or("0").trim().parse().unwrap_or(0);
@@ -254,6 +253,11 @@ fn handle_http(mut stream: TcpStream) {
         let _ = reader.read_exact(&mut body);
     }
 
+    if method == "POST" && path.starts_with("/mcp") && !guard::gateway_allows(&gw_secret) {
+        let msg = "{\"error\":\"unauthorized gateway\"}";
+        let _ = stream.write_all(format!("HTTP/1.1 401 Unauthorized\r\nContent-Type: application/json\r\nContent-Length: {}\r\nConnection: close\r\n\r\n{}", msg.len(), msg).as_bytes());
+        return;
+    }
     let resp_json = if method == "POST" && path.starts_with("/mcp") {
         let req: Value = serde_json::from_slice(&body).unwrap_or(Value::Null);
         let id = req.get("id").cloned().unwrap_or(json!(1));
