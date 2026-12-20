@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "email": { "type": "string", "description": "Normalized email address" },
+      "domain": { "type": "string", "description": "Email domain" },
+      "syntaxValid": { "type": "boolean", "description": "RFC-5322 syntax valid" },
+      "isDisposable": { "type": "boolean", "description": "Disposable/burner domain detected" },
+      "isRoleAccount": { "type": "boolean", "description": "Role-based mailbox (info@, admin@, noreply@)" },
+      "isFreeWebmail": { "type": "boolean", "description": "Consumer webmail (Gmail, Yahoo, Outlook.com)" },
+      "hasMx": { "type": "boolean", "description": "Live DNS MX mail servers active" },
+      "mailProvider": { "type": "string", "description": "Fingerprinted mail provider (Google Workspace, Microsoft 365, Proton, etc.)" },
+      "verdict": { "type": "string", "description": "SAFE_B2B, SAFE_ROLE, FREE_WEBMAIL, DISPOSABLE_BLOCK, or INVALID_NO_MX" },
+      "qualityScore": { "type": "integer", "description": "0-100 cold outreach safety score" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Verified Email Verdicts",
+      "transformation": {
+        "fields": ["email", "verdict", "qualityScore", "mailProvider", "hasMx", "isDisposable", "isRoleAccount", "isFreeWebmail"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

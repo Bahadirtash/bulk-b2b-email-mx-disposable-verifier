@@ -1,0 +1,26 @@
+{
+  "actorSpecification": 1,
+  "name": "bulk-b2b-email-mx-disposable-verifier",
+  "title": "Bulk B2B Email Verifier, Disposable Blocker & MX Provider Checker",
+  "description": "Ultra-low-overhead 128MB 100% Rust bulk B2B email validator: checks RFC-5322 syntax, blocks disposable/burner & role inboxes, fingerprints Google Workspace / Microsoft 365 MX hosts, and verifies SPF/DMARC.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "webServerSchema": "./openapi.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "output": {
+    "actorOutputSchemaVersion": 1,
+    "title": "Verified B2B Emails & Mail Provider Dataset",
+    "properties": {
+      "emails": {
+        "type": "string",
+        "title": "Verified B2B Email Results",
+        "template": "{{links.apiDefaultDatasetUrl}}/items"
+      }
+    }
+  }
+}

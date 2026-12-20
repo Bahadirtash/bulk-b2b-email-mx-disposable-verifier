@@ -1,0 +1,17 @@
+{
+  "title": "Bulk B2B Email Verifier Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "emails": {
+      "title": "Email Addresses to Verify",
+      "type": "array",
+      "description": "Bulk list of B2B or consumer email addresses to validate.",
+      "editor": "stringList",
+      "default": [
+        "admin@bahatechsoftware.com",
+        "test@mailinator.com"
+      ]
+    }
+  }
+}
