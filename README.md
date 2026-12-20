@@ -1,5 +1,15 @@
 # 🦀 Bulk B2B Email Verifier, Disposable Blocker & MX Provider Checker (`100% Rust`)
 
+<!-- BAHATECH-MULTI-CHANNEL-START -->
+## Enterprise Offline License, Cloud API & AI Agent Endpoint
+
+- **Full Offline Lifetime License (`$0/mo`, zero cloud upload):** [ShieldMSP Radar — Corporate Domain & Email Security Studio — $199](https://omni.bahatechsoftware.com/msp-attack-surface-kvkk-radar.html)  
+  *Need all 14 compliance & cybersecurity suites + Chrome MV3 Extensions?* [Omni All-14 Master Pass — $499](https://omni.bahatechsoftware.com/#bundle)
+- **Hosted Cloud API (Pay-Per-Event, zero setup):** [Apify Store — `bahatech/bulk-b2b-email-mx-disposable-verifier`](https://apify.com/bahatech/bulk-b2b-email-mx-disposable-verifier)
+- **AI Agent Pay-Per-Call (`x402` v2 Base Mainnet USDC, PayAI Bazaar indexed):** [`https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app`](https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app)
+
+<!-- BAHATECH-MULTI-CHANNEL-END -->
+
 [![Bahadirtash/bulk-b2b-email-mx-disposable-verifier MCP server](https://glama.ai/mcp/servers/Bahadirtash/bulk-b2b-email-mx-disposable-verifier/badges/score.svg)](https://glama.ai/mcp/servers/Bahadirtash/bulk-b2b-email-mx-disposable-verifier)
 
 `128 MB` native **100% Pure Rust** bulk B2B email validator and **Standby MCP Server (`/mcp`)** with domain-level DNS `MX` caching for **Instantly, Smartlead, Lemlist, Clay, n8n, Make.com, and AI SDR Agents**.
